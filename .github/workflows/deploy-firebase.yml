@@ -1,0 +1,17 @@
+name: Deploy to Firebase
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: "projects/270971283086/locations/global/workloadIdentityPools/github-pool/providers/github-provider"
+          service_account: "firebase-deployer@project-ffcd3a48-79da-40db-95f.iam.gserviceaccount.com"
+      - run: npx -y firebase-tools@latest deploy --only hosting --project sadahaq-apps-01 --non-interactive
