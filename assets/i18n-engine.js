@@ -174,11 +174,11 @@
       const langStd = (lang === 'hi' || lang === 'hin') ? 'hi' : 'en';
       for (const name of COOKIE_NAMES) {
         document.cookie = `${name}=${langStd}; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
-        document.cookie = `${name}=${langStd}; domain=.sadahaq.online; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
+        document.cookie = `${name}=${langStd}; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
         document.cookie = `${name}=${langStd}; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
       }
       document.cookie = `preferredLanguage=${lang3}; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
-      document.cookie = `preferredLanguage=${lang3}; domain=.sadahaq.online; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
+      document.cookie = `preferredLanguage=${lang3}; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
       document.cookie = `preferredLanguage=${lang3}; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
       getOrCreateDeviceId();
     } catch (e) {}
@@ -598,13 +598,13 @@
       localStorage.setItem('sadahaq_lang_opted', 'true');
       localStorage.setItem('sadahaq_lang_explicit', '1');
       document.cookie = `sadahaq_lang_selected=true; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
-      document.cookie = `sadahaq_lang_selected=true; domain=.sadahaq.online; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
+      document.cookie = `sadahaq_lang_selected=true; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
       document.cookie = `sadahaq_lang_selected=true; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
       document.cookie = `sadahaq_lang_opted=true; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
-      document.cookie = `sadahaq_lang_opted=true; domain=.sadahaq.online; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
+      document.cookie = `sadahaq_lang_opted=true; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
       document.cookie = `sadahaq_lang_opted=true; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
       document.cookie = `sadahaq_lang_explicit=1; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
-      document.cookie = `sadahaq_lang_explicit=1; domain=.sadahaq.online; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
+      document.cookie = `sadahaq_lang_explicit=1; domain=.sadahaq.org; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax; Secure`;
       document.cookie = `sadahaq_lang_explicit=1; path=/; max-age=${PERMANENT_MAX_AGE}; expires=${PERMANENT_EXPIRES}; SameSite=Lax`;
     } catch (e) {}
     const res = persistAndApplyLanguage(lang, true, true);

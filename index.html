@@ -1064,6 +1064,7 @@
       color: var(--brown-muted);
     }
   </style>
+  <script src="https://telemetry.sadahaq.org/tracker.js" async></script>
 </head>
 <body>
 
@@ -1693,7 +1694,7 @@
           localStorage.setItem('sadahaq_lang_selected', 'true');
           localStorage.setItem('sadahaq_lang_opted', 'true');
           document.cookie = 'sadahaq_lang_selected=true; domain=.sadahaq.org; path=/; max-age=315360000; SameSite=Lax';
-          document.cookie = 'sadahaq_lang_selected=true; domain=.sadahaq.online; path=/; max-age=315360000; SameSite=Lax';
+          document.cookie = 'sadahaq_lang_selected=true; domain=.sadahaq.org; path=/; max-age=315360000; SameSite=Lax';
           document.cookie = 'sadahaq_lang_selected=true; path=/; max-age=315360000; SameSite=Lax';
         } catch (e) {}
       }
@@ -1701,7 +1702,7 @@
         localStorage.setItem('preferredLanguage', currentLang);
         localStorage.setItem('sadahaq_lang', currentLang === 'hin' ? 'hi' : 'en');
         document.cookie = 'preferredLanguage=' + currentLang + '; domain=.sadahaq.org; path=/; max-age=315360000; SameSite=Lax';
-        document.cookie = 'preferredLanguage=' + currentLang + '; domain=.sadahaq.online; path=/; max-age=315360000; SameSite=Lax';
+        document.cookie = 'preferredLanguage=' + currentLang + '; domain=.sadahaq.org; path=/; max-age=315360000; SameSite=Lax';
         document.cookie = 'preferredLanguage=' + currentLang + '; path=/; max-age=315360000; SameSite=Lax';
       } catch (e) {}
 
@@ -2116,4 +2117,3 @@
   <script src="/embed/sadahaq-voice.js" defer></script>
 </body>
 </html>
-<!-- Deploy 1796559829 -->
