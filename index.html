@@ -4,8 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>STARTUP FUND | Founders Fund Inspired Civic & DeepTech Innovation</title>
-  <meta name="description" content="Technocrats Startup Fund - Section 8 non-profit seed capital, robotics prototyping labs, automated kitchens, healthcare sanitation, and rural livelihood incubator for Rohtak and Haryana.">
+  <meta name="description" content="Technocrats Startup Fund - Section 8 non-profit seed capital, robotics prototyping labs, automated kitchens, healthcare sanitation, and rural livelihood incubator for Rohtak and Haryana. See our Section 8 non-profit activities and apply today.">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     /* ─── FOUNDERS FUND AESTHETIC WITH SADAHAQ RULE 5 THEME PALETTE ─── */
@@ -1063,6 +1066,103 @@
       font-size: 0.75rem;
       color: var(--brown-muted);
     }
+
+    /* ─── GEN Z / WOMEN-FRIENDLY REFRESH (overrides above; warm, vibrant, rounded) ─── */
+    :root {
+      --cream-bg: #FFF7F1;
+      --cream-surface: #FDEBDD;
+      --cream-card: #FFFFFF;
+      --coral: #E8505B;
+      --coral-deep: #C23A47;
+      --marigold: #F6B23C;
+      --teal: #0F8B8D;
+      --teal-deep: #0B6E70;
+      --lavender: #E9E1FA;
+      --lavender-deep: #5B3FA6;
+      --terracotta: #C23A47;
+      --terracotta-hover: #9E2A36;
+      --font-sans: "Poppins", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --shadow-soft: 0 10px 30px rgba(92, 64, 51, 0.12);
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body { font-family: var(--font-sans); }
+    :focus-visible { outline: 3px solid var(--lavender-deep); outline-offset: 3px; border-radius: 6px; }
+    header.ff-header { border-radius: 0 0 var(--radius-md) var(--radius-md); padding: 12px 20px; }
+    header.ff-header.scrolled { padding: 10px 20px; border-bottom-color: var(--coral); }
+    .ff-stripes .stripe { border-radius: 4px; }
+    .stripe-gold { background-color: var(--marigold); }
+    .stripe-green { background-color: var(--teal); }
+    .ff-brand-title { letter-spacing: 0.1em; }
+    .ff-header-actions { gap: 10px; }
+    .ff-lang-pill { border-radius: 999px; border-color: var(--teal); }
+    .ff-lang-btn { min-height: 44px; }
+    .ff-menu-toggle { min-width: 44px; min-height: 44px; }
+    .ff-apply-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 44px; padding: 0 20px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--coral), var(--coral-deep));
+      color: #fff; font-weight: 700; font-size: 0.9rem; white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(194, 58, 71, 0.35);
+    }
+    .ff-apply-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(194, 58, 71, 0.4); }
+    @media (max-width: 480px) { .ff-brand-sub { display: none; } .ff-apply-cta { padding: 0 14px; font-size: 0.82rem; } }
+    .ff-menu-item a { min-height: 48px; align-items: center; }
+    .ff-menu-item a:hover { color: var(--coral-deep); }
+    .ff-menu-num { color: var(--teal-deep); }
+    .slide-cta-link, .btn-ff-submit, .tool-btn { min-height: 44px; border-radius: 999px; }
+    .btn-ff-submit { background: linear-gradient(135deg, var(--coral), var(--coral-deep)); color: #fff; border: 0; }
+    .slider-arrow-btn, .slider-dot { min-width: 44px; min-height: 44px; }
+    .manifesto-section {
+      background: linear-gradient(180deg, var(--cream-bg), var(--lavender) 140%);
+      padding: 64px 20px 56px;
+    }
+    @media (min-width: 769px) { .manifesto-section { padding: 100px 36px 90px; } }
+    .manifesto-prehead { color: var(--coral-deep); }
+    .manifesto-callout { border-radius: var(--radius-md); }
+    .ff-footer-col a { display: inline-block; min-height: 32px; padding: 4px 0; }
+    footer.ff-footer { border-top: 0; border-radius: var(--radius-lg) var(--radius-lg) 0 0; background: linear-gradient(160deg, #2C1810, #3b1f3f); padding: 56px 20px 32px; }
+    @media (min-width: 769px) { footer.ff-footer { padding: 70px 36px 40px; } }
+    .ff-footer-col p { color: #F3E6DA; }
+    .ff-footer-col h5, .ff-footer-col p[style*="gold"] { color: var(--marigold) !important; }
+
+    /* ─── SECTION 8 ACTIVITIES CAROUSEL ─── */
+    .s8-section { padding: 64px 20px; background: linear-gradient(180deg, var(--lavender) 0%, var(--cream-bg) 100%); border-bottom: 1px solid var(--brown-light); }
+    .s8-container { max-width: 1080px; margin: 0 auto; }
+    .s8-eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--teal); color: #fff; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .s8-heading { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 800; line-height: 1.2; margin-bottom: 14px; color: var(--brown-black); }
+    .s8-intro { max-width: 760px; font-size: 1.02rem; line-height: 1.7; color: var(--brown-medium); margin-bottom: 28px; }
+    .s8-carousel { position: relative; background: var(--cream-card); border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); overflow: hidden; }
+    .s8-viewport { overflow: hidden; touch-action: pan-y; }
+    .s8-track { display: flex; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+    .s8-slide { flex: 0 0 100%; min-width: 0; display: grid; grid-template-columns: 1fr; }
+    .s8-media { aspect-ratio: 1408 / 768; background: var(--cream-surface); overflow: hidden; }
+    .s8-media img { width: 100%; height: 100%; object-fit: cover; display: block; -webkit-user-drag: none; user-select: none; }
+    .s8-body { padding: 22px 22px 18px; }
+    .s8-count { font-weight: 700; font-size: 0.8rem; color: var(--coral-deep); letter-spacing: 0.08em; margin-bottom: 6px; }
+    .s8-title { font-size: 1.35rem; font-weight: 800; line-height: 1.25; margin-bottom: 10px; color: var(--brown-black); }
+    .s8-text { font-size: 1rem; line-height: 1.65; color: var(--brown-medium); }
+    @media (min-width: 900px) {
+      .s8-section { padding: 90px 36px; }
+      .s8-slide { grid-template-columns: 1.25fr 1fr; align-items: stretch; }
+      .s8-media { aspect-ratio: auto; min-height: 380px; }
+      .s8-body { padding: 40px 40px 56px; display: flex; flex-direction: column; justify-content: center; }
+      .s8-title { font-size: 1.8rem; }
+    }
+    .s8-controls { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 8px 16px 18px; flex-wrap: wrap; }
+    .s8-btn { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--teal); background: #fff; color: var(--teal-deep); cursor: pointer; font-size: 1rem; display: inline-flex; align-items: center; justify-content: center; transition: background 0.2s, color 0.2s; }
+    .s8-btn:hover { background: var(--teal); color: #fff; }
+    .s8-dots { display: flex; gap: 2px; }
+    .s8-dot { width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+    .s8-dot::before { content: ''; width: 12px; height: 12px; border-radius: 999px; background: var(--brown-light); transition: width 0.3s, background 0.3s; }
+    .s8-dot[aria-current="true"]::before { width: 28px; background: var(--coral); }
+    .s8-note { margin-top: 14px; font-size: 0.85rem; color: var(--brown-medium); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .s8-track { transition: none; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+    }
   </style>
   <script src="https://telemetry.sadahaq.org/tracker.js" async></script>
 </head>
@@ -1090,6 +1190,8 @@
         </button>
       </div>
 
+      <a href="#apply" class="ff-apply-cta" data-en="Apply Now" data-hi="अभी आवेदन करें">Apply Now</a>
+
       <!-- Hamburger Menu Toggle Button -->
       <button class="ff-menu-toggle" id="ff-menu-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">
         <span></span>
@@ -1116,26 +1218,32 @@
           </a>
         </li>
         <li class="ff-menu-item">
-          <a href="#running-banner" onclick="toggleMenu()">
+          <a href="#section8-activities" onclick="toggleMenu()">
             <span class="ff-menu-num">03</span>
+            <span data-en="Section 8 Non-Profit Activities" data-hi="धारा 8 गैर-लाभकारी गतिविधियां">Section 8 Non-Profit Activities</span>
+          </a>
+        </li>
+        <li class="ff-menu-item">
+          <a href="#running-banner" onclick="toggleMenu()">
+            <span class="ff-menu-num">04</span>
             <span data-en="All 23 Tracks Running Banner" data-hi="सभी 23 ट्रैक्स रनिंग बैनर">All 23 Tracks Running Banner</span>
           </a>
         </li>
         <li class="ff-menu-item">
           <a href="#portfolio" onclick="toggleMenu()">
-            <span class="ff-menu-num">04</span>
+            <span class="ff-menu-num">05</span>
             <span data-en="Portfolio Directory" data-hi="पोर्टफोलियो डायरेक्टरी">Portfolio Directory</span>
           </a>
         </li>
         <li class="ff-menu-item">
           <a href="#apply" onclick="toggleMenu()">
-            <span class="ff-menu-num">05</span>
+            <span class="ff-menu-num">06</span>
             <span data-en="Apply for Seed Funding" data-hi="बीज पूंजी हेतु आवेदन">Apply for Seed Funding</span>
           </a>
         </li>
         <li class="ff-menu-item">
           <a href="#tracker" onclick="toggleMenu()">
-            <span class="ff-menu-num">06</span>
+            <span class="ff-menu-num">07</span>
             <span data-en="Track Application Status" data-hi="आवेदन स्थिति जांचें">Track Application Status</span>
           </a>
         </li>
@@ -1336,12 +1444,86 @@
           <p data-en="Our ₹6.00 Crore corpus is distributed across 6 foundational pillars: Robotics, Automated Kitchens, Affordable Healthcare, Spatial Education, Cultural Heritage, and Grassroots Livelihood." data-hi="हमारा ₹6.00 करोड़ का कॉर्पस 6 स्तंभों में विभाजित है: रोबोटिक्स, स्वचालित रसोई, किफायती स्वास्थ्य, स्थानिक शिक्षा, सांस्कृतिक धरोहर और जमीनी आजीविका।">
             Our ₹6.00 Crore corpus is distributed across 6 foundational pillars: Robotics, Automated Kitchens, Affordable Healthcare, Spatial Education, Cultural Heritage, and Grassroots Livelihood.
           </p>
+          <!-- EDITABLE PLACEHOLDER COPY -->
+          <p data-en="Women founders, self-help groups and first-time builders are warmly invited. Bring your idea, your community and your questions." data-hi="महिला उद्यमियों, स्वयं सहायता समूहों और पहली बार कुछ बनाने वालों का हार्दिक स्वागत है। अपना विचार, अपना समुदाय और अपने सवाल साथ लाएं।">Women founders, self-help groups and first-time builders are warmly invited. Bring your idea, your community and your questions.</p>
           <div style="margin-top: 30px;">
             <a href="#apply" class="slide-cta-link" style="color: var(--brown-black);">
               <span data-en="Apply with your Hardware or Social Venture" data-hi="अपने नवाचार हेतु आवेदन करें">Apply with your Hardware or Social Venture</span>
               <span class="slide-arrow-circle" style="border-color: var(--brown-black);"><i class="fa-solid fa-arrow-right"></i></span>
             </a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 NON-PROFIT ACTIVITIES SLIDESHOW -->
+  <section class="s8-section" id="section8-activities" aria-labelledby="s8-heading">
+    <div class="s8-container">
+      <span class="s8-eyebrow" data-en="SECTION 8 // NOT FOR PROFIT" data-hi="धारा 8 // गैर-लाभकारी">SECTION 8 // NOT FOR PROFIT</span>
+      <h2 class="s8-heading" id="s8-heading" data-en="Our Section 8 Non-Profit Activities" data-hi="हमारी धारा 8 गैर-लाभकारी गतिविधियां">Our Section 8 Non-Profit Activities</h2>
+      <!-- EDITABLE PLACEHOLDER COPY -->
+      <p class="s8-intro" data-en="Section 8 of the Companies Act, 2013 provides for a not-for-profit company, where any surplus is applied to promoting the company's objects instead of being paid out to its members. Here are the six areas where we work." data-hi="कंपनी अधिनियम, 2013 की धारा 8 गैर-लाभकारी कंपनी का प्रावधान करती है, जिसमें कोई भी अधिशेष सदस्यों में बांटने के बजाय कंपनी के उद्देश्यों को आगे बढ़ाने में लगाया जाता है। ये हमारे काम के छह क्षेत्र हैं।">Section 8 of the Companies Act, 2013 provides for a not-for-profit company, where any surplus is applied to promoting the company's objects instead of being paid out to its members. Here are the six areas where we work.</p>
+
+      <div class="s8-carousel" id="s8-carousel" role="region" aria-roledescription="carousel" aria-label="Section 8 non-profit activities" data-aria-en="Section 8 non-profit activities" data-aria-hi="धारा 8 गैर-लाभकारी गतिविधियां">
+        <div class="s8-viewport" id="s8-viewport">
+          <!-- EDITABLE PLACEHOLDER COPY (slide titles and descriptions below) -->
+          <div class="s8-track" id="s8-track" aria-live="off">
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="1 / 6" id="s8-slide-0">
+            <div class="s8-media"><img src="/banner-images/02_robotics_ai_lab.png" alt="Students and engineers building robots in a robotics and AI prototyping lab" width="1408" height="768" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">01 / 06</div>
+              <h3 class="s8-title" data-en="Robotics and DeepTech Labs" data-hi="रोबोटिक्स और डीपटेक लैब">Robotics and DeepTech Labs</h3>
+              <p class="s8-text" data-en="Hands-on prototyping labs where young builders turn robotics and AI ideas into working machines, with engineering mentorship along the way." data-hi="प्रोटोटाइपिंग लैब जहां युवा रोबोटिक्स और एआई के विचारों को चलती मशीनों में बदलते हैं, अनुभवी इंजीनियरों के मार्गदर्शन के साथ।">Hands-on prototyping labs where young builders turn robotics and AI ideas into working machines, with engineering mentorship along the way.</p>
+            </div>
+          </article>
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="2 / 6" id="s8-slide-1">
+            <div class="s8-media"><img src="/banner-images/03_automated_kitchen_1.png" alt="Clean automated community kitchen preparing meals" width="1408" height="768" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">02 / 06</div>
+              <h3 class="s8-title" data-en="Automated Community Kitchens" data-hi="स्वचालित सामुदायिक रसोई">Automated Community Kitchens</h3>
+              <p class="s8-text" data-en="Machines that cook food cleanly and free up human hands, so community meals can be prepared hygienically and at scale." data-hi="ऐसी मशीनें जो भोजन को स्वच्छ तरीके से तैयार करती हैं और मानव हाथों को मुक्त करती हैं, ताकि सामुदायिक भोजन साफ-सुथरे ढंग से बन सके।">Machines that cook food cleanly and free up human hands, so community meals can be prepared hygienically and at scale.</p>
+            </div>
+          </article>
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="3 / 6" id="s8-slide-2">
+            <div class="s8-media"><img src="/banner-images/06_deep_house_cleaning.png" alt="Trained cleaning team with equipment sanitising a home" width="1408" height="768" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">03 / 06</div>
+              <h3 class="s8-title" data-en="Affordable Healthcare and Sanitation" data-hi="किफायती स्वास्थ्य और स्वच्छता">Affordable Healthcare and Sanitation</h3>
+              <p class="s8-text" data-en="Support for the ₹20 clinical diagnostic network and clean-living services, with laboratories that verify purity and public health." data-hi="₹20 जन-स्वास्थ्य जांच नेटवर्क और स्वच्छता सेवाओं को सहयोग, ऐसी प्रयोगशालाओं के साथ जो शुद्धता और जन-स्वास्थ्य सुनिश्चित करती हैं।">Support for the ₹20 clinical diagnostic network and clean-living services, with laboratories that verify purity and public health.</p>
+            </div>
+          </article>
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="4 / 6" id="s8-slide-3">
+            <div class="s8-media"><img src="/banner-images/11_immersive_education.png" alt="Students learning through immersive spatial technology" width="1408" height="768" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">04 / 06</div>
+              <h3 class="s8-title" data-en="Spatial and Immersive Education" data-hi="स्थानिक और इमर्सिव शिक्षा">Spatial and Immersive Education</h3>
+              <p class="s8-text" data-en="Immersive, spatial learning tools that bring lessons to life for students in Haryana, in the classroom and in the community." data-hi="इमर्सिव और स्थानिक शिक्षण उपकरण जो हरियाणा के विद्यार्थियों के लिए पढ़ाई को जीवंत बनाते हैं, कक्षा में भी और समुदाय में भी।">Immersive, spatial learning tools that bring lessons to life for students in Haryana, in the classroom and in the community.</p>
+            </div>
+          </article>
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="5 / 6" id="s8-slide-4">
+            <div class="s8-media"><img src="/banner-images/09_chhappan_bhog_labeled.png" alt="Community gathering with devotional music and a Chhappan Bhog offering" width="1408" height="768" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">05 / 06</div>
+              <h3 class="s8-title" data-en="Cultural Heritage and Chhappan Bhog" data-hi="सांस्कृतिक धरोहर और छप्पन भोग">Cultural Heritage and Chhappan Bhog</h3>
+              <p class="s8-text" data-en="Preserving our cultural heritage and the artisans who keep it alive, including community Chhappan Bhog traditions." data-hi="हमारी सांस्कृतिक धरोहर और उसे जीवित रखने वाले कारीगरों का संरक्षण, जिसमें सामुदायिक छप्पन भोग की परंपराएं शामिल हैं।">Preserving our cultural heritage and the artisans who keep it alive, including community Chhappan Bhog traditions.</p>
+            </div>
+          </article>
+          <article class="s8-slide" role="group" aria-roledescription="slide" aria-label="6 / 6" id="s8-slide-5">
+            <div class="s8-media"><img src="/banner-images/12_three_generations_education.png" alt="Three generations of women and a girl reading a book together" width="1408" height="768" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="s8-body">
+              <div class="s8-count">06 / 06</div>
+              <h3 class="s8-title" data-en="Grassroots Livelihood and Women SHGs" data-hi="जमीनी आजीविका और महिला स्वयं सहायता समूह">Grassroots Livelihood and Women SHGs</h3>
+              <p class="s8-text" data-en="Livelihood support for rural families, with women self-help groups at the centre, so skills, income and learning grow together." data-hi="ग्रामीण परिवारों के लिए आजीविका सहयोग, जिसके केंद्र में महिला स्वयं सहायता समूह हैं, ताकि कौशल, आय और शिक्षा साथ-साथ बढ़ें।">Livelihood support for rural families, with women self-help groups at the centre, so skills, income and learning grow together.</p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="s8-controls">
+          <button type="button" class="s8-btn" id="s8-prev" aria-label="Previous slide" data-aria-en="Previous slide" data-aria-hi="पिछली स्लाइड"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+          <div class="s8-dots" id="s8-dots"><button type="button" class="s8-dot" data-s8-dot="0" aria-label="Go to slide 1" data-aria-en="Go to slide 1" data-aria-hi="स्लाइड 1 पर जाएं" aria-current="true"></button><button type="button" class="s8-dot" data-s8-dot="1" aria-label="Go to slide 2" data-aria-en="Go to slide 2" data-aria-hi="स्लाइड 2 पर जाएं" aria-current="false"></button><button type="button" class="s8-dot" data-s8-dot="2" aria-label="Go to slide 3" data-aria-en="Go to slide 3" data-aria-hi="स्लाइड 3 पर जाएं" aria-current="false"></button><button type="button" class="s8-dot" data-s8-dot="3" aria-label="Go to slide 4" data-aria-en="Go to slide 4" data-aria-hi="स्लाइड 4 पर जाएं" aria-current="false"></button><button type="button" class="s8-dot" data-s8-dot="4" aria-label="Go to slide 5" data-aria-en="Go to slide 5" data-aria-hi="स्लाइड 5 पर जाएं" aria-current="false"></button><button type="button" class="s8-dot" data-s8-dot="5" aria-label="Go to slide 6" data-aria-en="Go to slide 6" data-aria-hi="स्लाइड 6 पर जाएं" aria-current="false"></button></div>
+          <button type="button" class="s8-btn" id="s8-next" aria-label="Next slide" data-aria-en="Next slide" data-aria-hi="अगली स्लाइड"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          <button type="button" class="s8-btn" id="s8-toggle" aria-label="Pause slideshow" data-aria-en-playing="Pause slideshow" data-aria-hi-playing="स्लाइडशो रोकें" data-aria-en-paused="Play slideshow" data-aria-hi-paused="स्लाइडशो चलाएं"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
         </div>
       </div>
     </div>
@@ -1607,11 +1789,13 @@
 
       <div class="ff-footer-col">
         <h5 data-en="Core Verticals" data-hi="प्रमुख क्षेत्र">Core Verticals</h5>
+        <p><a href="#section8-activities">00 // Section 8 Activities</a></p>
         <p><a href="#running-banner" onclick="filterBanners('ai_deeptech')">01 // Robotics & AI Lab</a></p>
         <p><a href="#running-banner" onclick="filterBanners('food_tech')">02 // Automated Kitchens</a></p>
         <p><a href="#running-banner" onclick="filterBanners('health_sanitation')">03 // ₹20 Diagnostic Lab</a></p>
         <p><a href="#running-banner" onclick="filterBanners('cultural_heritage')">04 // Chhappan Bhog Heritage</a></p>
         <p><a href="#running-banner" onclick="filterBanners('community_welfare')">05 // Grassroots SHGs</a></p>
+        <p><a href="#apply" data-en="Apply for Seed Funding" data-hi="बीज पूंजी हेतु आवेदन">Apply for Seed Funding</a></p>
       </div>
 
       <div class="ff-footer-col">
@@ -2112,6 +2296,106 @@
       syncTopLangPill();
       initApp();
     });
+  </script>
+  <!-- SECTION 8 CAROUSEL SCRIPT (self-contained, no globals) -->
+  <script>
+  (function () {
+    var root = document.getElementById('s8-carousel');
+    if (!root) return;
+    var track = document.getElementById('s8-track');
+    var slides = Array.prototype.slice.call(track.children);
+    var dots = Array.prototype.slice.call(root.querySelectorAll('.s8-dot'));
+    var toggleBtn = document.getElementById('s8-toggle');
+    var viewport = document.getElementById('s8-viewport');
+    var reduceMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var idx = 0, timer = null, userPaused = reduceMq.matches, hovering = false, focusing = false;
+
+    function isHindi() { return typeof currentLang !== 'undefined' && currentLang === 'hin'; }
+    function labels() {
+      var hi = isHindi();
+      root.setAttribute('aria-label', root.getAttribute(hi ? 'data-aria-hi' : 'data-aria-en'));
+      root.querySelectorAll('[data-aria-en]').forEach(function (el) {
+        el.setAttribute('aria-label', el.getAttribute(hi ? 'data-aria-hi' : 'data-aria-en'));
+      });
+      var st = userPaused ? 'paused' : 'playing';
+      toggleBtn.setAttribute('aria-label', toggleBtn.getAttribute('data-aria-' + (hi ? 'hi' : 'en') + '-' + st));
+    }
+    function show(n, fromUser) {
+      idx = (n + slides.length) % slides.length;
+      track.style.transform = 'translateX(' + (-100 * idx) + '%)';
+      slides.forEach(function (sl, i) {
+        sl.setAttribute('aria-hidden', i === idx ? 'false' : 'true');
+        sl.classList.toggle('is-active', i === idx);
+        var focusables = sl.querySelectorAll('a,button');
+        focusables.forEach(function (f) { f.tabIndex = i === idx ? 0 : -1; });
+      });
+      dots.forEach(function (d, i) { d.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+      if (fromUser) restart();
+    }
+    function canAutoplay() { return !userPaused && !hovering && !focusing && !document.hidden && !reduceMq.matches; }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } track.setAttribute('aria-live', 'polite'); }
+    function start() {
+      stop();
+      if (!canAutoplay()) return;
+      track.setAttribute('aria-live', 'off');
+      timer = setInterval(function () { show(idx + 1); }, 6000);
+    }
+    function restart() { start(); }
+    function setPaused(p) {
+      userPaused = p;
+      toggleBtn.firstElementChild.className = p ? 'fa-solid fa-play' : 'fa-solid fa-pause';
+      labels();
+      start();
+    }
+
+    document.getElementById('s8-prev').addEventListener('click', function () { show(idx - 1, true); });
+    document.getElementById('s8-next').addEventListener('click', function () { show(idx + 1, true); });
+    dots.forEach(function (d) {
+      d.addEventListener('click', function () { show(parseInt(d.getAttribute('data-s8-dot'), 10), true); });
+    });
+    toggleBtn.addEventListener('click', function () { setPaused(!userPaused); });
+
+    root.addEventListener('mouseenter', function () { hovering = true; start(); });
+    root.addEventListener('mouseleave', function () { hovering = false; start(); });
+    root.addEventListener('focusin', function () { focusing = true; start(); });
+    root.addEventListener('focusout', function (e) {
+      if (!root.contains(e.relatedTarget)) { focusing = false; start(); }
+    });
+    root.setAttribute('tabindex', '-1');
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { show(idx - 1, true); e.preventDefault(); }
+      else if (e.key === 'ArrowRight') { show(idx + 1, true); e.preventDefault(); }
+    });
+    document.addEventListener('visibilitychange', start);
+    var onMq = function () { if (reduceMq.matches) { userPaused = true; toggleBtn.firstElementChild.className = 'fa-solid fa-play'; labels(); } start(); };
+    if (reduceMq.addEventListener) reduceMq.addEventListener('change', onMq);
+
+    // Swipe (pointer events cover touch and mouse drag)
+    var startX = null, startY = null, dragged = false;
+    viewport.addEventListener('pointerdown', function (e) { startX = e.clientX; startY = e.clientY; dragged = false; });
+    viewport.addEventListener('pointerup', function (e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX, dy = e.clientY - startY;
+      startX = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { show(idx + (dx < 0 ? 1 : -1), true); }
+    });
+    viewport.addEventListener('pointercancel', function () { startX = null; });
+
+    // Keep aria-labels in sync with the page language toggle
+    if (typeof window.setLanguage === 'function') {
+      var origSetLanguage = window.setLanguage;
+      window.setLanguage = function () {
+        var r = origSetLanguage.apply(this, arguments);
+        labels();
+        return r;
+      };
+    }
+
+    toggleBtn.firstElementChild.className = userPaused ? 'fa-solid fa-play' : 'fa-solid fa-pause';
+    labels();
+    show(0);
+    start();
+  })();
   </script>
   <script src="/embed/sadahaq-reels.js" defer></script>
   <script src="/embed/sadahaq-voice.js" defer></script>
