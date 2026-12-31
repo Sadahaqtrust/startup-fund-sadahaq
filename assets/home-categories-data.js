@@ -454,7 +454,7 @@ const UNIFIED_CATEGORIES = [{"id": "cat_community_govt", "name_hi": "समु�
         footerSellerReg: "Seller Registration",
         footerSaathiJoin: "Saathi Registration",
         footerDashboard: "Dashboard",
-        footerCopy: "© 2026 Sada Haq Trust Rohtak. All rights reserved.",
+        footerCopy: "© 2026 Technocrats AI International. All rights reserved.",
         footerPrivacy: "Privacy Policy",
         footerTerms: "Terms of Service",
         footerWcag: "Accessibility",
