@@ -1,5 +1,5 @@
 /**
- * SadaHaq.online — Progressive Web App (PWA) Installation & Device Persistence Engine (v2)
+ * sadahaq.org — Progressive Web App (PWA) Installation & Device Persistence Engine (v2)
  * Bilingual (Hindi default / English) with zero cross-language character leakage.
  */
 (function () {
@@ -91,7 +91,7 @@
       bannerBtn: '📲 Install App',
       bannerDismiss: 'Dismiss for now',
       modalTitle: 'Install Sadahaq Super App',
-      modalSub: 'SadaHaq.online Official Progressive Web App',
+      modalSub: 'sadahaq.org Official Progressive Web App',
       iosTitle: '🍏 Steps to install on iPhone / iPad (Safari):',
       iosStep1: 'Tap the Share (⬆️) button in the bottom toolbar.',
       iosStep2: 'Scroll down and select "Add to Home Screen".',

@@ -1,5 +1,5 @@
 /**
- * SadaHaq.online — Unified Text-to-Voice (TTS) Engine
+ * sadahaq.org — Unified Text-to-Voice (TTS) Engine
  * Same natural voice audio experience as saathi.sadahaq.org
  *
  * Features:

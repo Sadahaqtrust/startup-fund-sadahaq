@@ -1,5 +1,5 @@
 /**
- * SadaHaq.online — Unified Platform Navigation Guard & Lifetime Device + User Language Engine
+ * sadahaq.org — Unified Platform Navigation Guard & Lifetime Device + User Language Engine
  * Default language: 'hi' (Hindi)
  * Supported languages: 'hi' (Hindi), 'en' (English)
  *

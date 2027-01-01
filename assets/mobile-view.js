@@ -1,5 +1,5 @@
 /**
- * SadaHaq.online — Mandatory Mobile Viewport Engine (Mobile Browser on Desktop)
+ * sadahaq.org — Mandatory Mobile Viewport Engine (Mobile Browser on Desktop)
  * Enforces smartphone viewport constraints and disables desktop breakpoint expansion.
  */
 (function () {
